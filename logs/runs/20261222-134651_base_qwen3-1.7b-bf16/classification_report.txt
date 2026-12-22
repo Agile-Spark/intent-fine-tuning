@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+    chitchat     0.0000    0.0000    0.0000      13.0
+ comparative     0.0000    0.0000    0.0000      13.0
+     factual     0.0000    0.0000    0.0000      13.0
+   multi_hop     0.0000    0.0000    0.0000      13.0
+out_of_scope     0.0000    0.0000    0.0000      13.0
+      policy     0.0000    0.0000    0.0000      13.0
+  procedural     0.0000    0.0000    0.0000      13.0
+     summary     0.0000    0.0000    0.0000      13.0
+
+   micro avg     0.0000    0.0000    0.0000     104.0
+   macro avg     0.0000    0.0000    0.0000     104.0
+weighted avg     0.0000    0.0000    0.0000     104.0

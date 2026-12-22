@@ -1,0 +1,211 @@
+{
+  "accuracy": 0.0,
+  "macro_precision": 0.0,
+  "macro_recall": 0.0,
+  "macro_f1": 0.0,
+  "weighted_f1": 0.0,
+  "invalid_rate": 1.0,
+  "per_class": {
+    "chitchat": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    },
+    "comparative": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    },
+    "factual": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    },
+    "multi_hop": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    },
+    "out_of_scope": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    },
+    "policy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    },
+    "procedural": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    },
+    "summary": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 13
+    }
+  },
+  "labels": [
+    "chitchat",
+    "comparative",
+    "factual",
+    "multi_hop",
+    "out_of_scope",
+    "policy",
+    "procedural",
+    "summary",
+    "<无效输出>"
+  ],
+  "confusion_matrix": {
+    "chitchat": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0,
+      "<无效输出>": 13
+    },
+    "comparative": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0,
+      "<无效输出>": 13
+    },
+    "factual": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0,
+      "<无效输出>": 13
+    },
+    "multi_hop": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0,
+      "<无效输出>": 13
+    },
+    "out_of_scope": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0,
+      "<无效输出>": 13
+    },
+    "policy": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0,
+      "<无效输出>": 13
+    },
+    "procedural": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0,
+      "<无效输出>": 13
+    },
+    "summary": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0,
+      "<无效输出>": 13
+    }
+  },
+  "top_confusions": [
+    {
+      "true": "comparative",
+      "pred": "<无效输出>",
+      "count": 13
+    },
+    {
+      "true": "procedural",
+      "pred": "<无效输出>",
+      "count": 13
+    },
+    {
+      "true": "chitchat",
+      "pred": "<无效输出>",
+      "count": 13
+    },
+    {
+      "true": "factual",
+      "pred": "<无效输出>",
+      "count": 13
+    },
+    {
+      "true": "summary",
+      "pred": "<无效输出>",
+      "count": 13
+    },
+    {
+      "true": "out_of_scope",
+      "pred": "<无效输出>",
+      "count": 13
+    },
+    {
+      "true": "policy",
+      "pred": "<无效输出>",
+      "count": 13
+    },
+    {
+      "true": "multi_hop",
+      "pred": "<无效输出>",
+      "count": 13
+    }
+  ],
+  "run_id": "20261222-134651_base_qwen3-1.7b-bf16",
+  "tag": "base",
+  "name": "qwen3-1.7b-bf16",
+  "timestamp": "2026-12-22T13:46:51",
+  "model": "model/Qwen3-1.7B-bf16",
+  "adapter": false,
+  "n_samples": 104,
+  "avg_latency_s": 0.197,
+  "test_file": "data/processed/test.jsonl",
+  "test_sha": "0203aee6f1e1"
+}

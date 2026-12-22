@@ -1,0 +1,104 @@
+{"query": "线上申请和线下申请项目立项，哪种流程更简单（补充场景27）", "expected": "comparative", "pred": "项目立项流程的复杂程度因具体情况而异，但一般来说，线上申请流程通常比线下申请流程更简单。线上申请可以通过电子平台提交材料", "raw": "项目立项流程的复杂程度因具体情况而异，但一般来说，线上申请流程通常比线下申请流程更简单。线上申请可以通过电子平台提交材料", "correct": false}
+{"query": "第一次办理合同审批，能按步骤说明一下吗（补充场景59）", "expected": "procedural", "pred": "合同审批", "raw": "合同审批", "correct": false}
+{"query": "谁负责审批加班申请？审批完成后如何查询结果（补充场景18）", "expected": "procedural", "pred": "审批流程相关", "raw": "审批流程相关", "correct": false}
+{"query": "明白啦", "expected": "chitchat", "pred": "明白", "raw": "明白", "correct": false}
+{"query": "销售员工办理请假申请的具体流程是什么？", "expected": "procedural", "pred": "请假申请流程通常包括以下几个步骤：\n\n1. **填写请假申请表**：员工根据自身情况填写请假申请表，注明请假类型、时间、", "raw": "请假申请流程通常包括以下几个步骤：\n\n1. **填写请假申请表**：员工根据自身情况填写请假申请表，注明请假类型、时间、", "correct": false}
+{"query": "在OA系统里如何提交差旅申请？", "expected": "procedural", "pred": "差旅申请", "raw": "差旅申请", "correct": false}
+{"query": "公司病假的标准是什么？", "expected": "factual", "pred": "工作病假", "raw": "工作病假", "correct": false}
+{"query": "帮我总结一下销售部门的审批流程。", "expected": "summary", "pred": "销售部门的审批流程通常包括以下几个步骤：\n\n1. **需求提出**：销售代表或部门负责人提出销售请求或审批申请。\n2. **", "raw": "销售部门的审批流程通常包括以下几个步骤：\n\n1. **需求提出**：销售代表或部门负责人提出销售请求或审批申请。\n2. **", "correct": false}
+{"query": "帮我修复电脑上的电脑网络问题（补充场景73）", "expected": "out_of_scope", "pred": "网络问题", "raw": "网络问题", "correct": false}
+{"query": "在OA系统里如何提交差旅申请（补充场景33）", "expected": "procedural", "pred": "提交差旅申请", "raw": "提交差旅申请", "correct": false}
+{"query": "帮我翻译这段人工智能文本（补充场景61）", "expected": "out_of_scope", "pred": "无法翻译，因为您提供的内容不是文本，而是“补充场景61”，这可能是指某个特定场景或章节的补充内容，而非可翻译", "raw": "无法翻译，因为您提供的内容不是文本，而是“补充场景61”，这可能是指某个特定场景或章节的补充内容，而非可翻译", "correct": false}
+{"query": "最新的发票制度有没有明确适用范围？", "expected": "policy", "pred": "发票制度的适用范围通常由国家税务总局或相关法规明确规定，具体范围可能包括但不限于以下方面：\n\n1. **销售商品**：销售货物（", "raw": "发票制度的适用范围通常由国家税务总局或相关法规明确规定，具体范围可能包括但不限于以下方面：\n\n1. **销售商品**：销售货物（", "correct": false}
+{"query": "你能做什么（补充场景7）", "expected": "chitchat", "pred": "补充场景7", "raw": "补充场景7", "correct": false}
+{"query": "员工离职前还有未完成的差旅申请，应该由谁接手，费用如何结算（补充场景69）", "expected": "multi_hop", "pred": "离职员工", "raw": "离职员工", "correct": false}
+{"query": "公司对发票有没有金额上限？", "expected": "factual", "pred": "金额上限", "raw": "金额上限", "correct": false}
+{"query": "用五条要点概括加班相关文件。", "expected": "summary", "pred": "1. 加班审批流程  \n2. 加班工资计算标准  \n3. 加班时间限制规定  \n4. 加班申请与审批手续", "raw": "1. 加班审批流程  \n2. 加班工资计算标准  \n3. 加班时间限制规定  \n4. 加班申请与审批手续  \n", "correct": false}
+{"query": "我想确认公司用印的制度要求，帮我查一下。", "expected": "policy", "pred": "确认制度", "raw": "确认制度", "correct": false}
+{"query": "再见！", "expected": "chitchat", "pred": "告别", "raw": "告别", "correct": false}
+{"query": "你好", "expected": "chitchat", "pred": "未知", "raw": "未知", "correct": false}
+{"query": "查询一下音乐的实时比赛比分（补充场景42）", "expected": "out_of_scope", "pred": "比赛比分", "raw": "比赛比分", "correct": false}
+{"query": "提炼管理制度中关于培训的核心要求。", "expected": "summary", "pred": "培训", "raw": "培训", "correct": false}
+{"query": "申请采购申请需要经过哪些审批步骤？", "expected": "procedural", "pred": "采购申请审批步骤通常包括以下环节：\n\n1. **填写采购申请单**：填写详细的采购信息，如采购物品、数量、用途、预算", "raw": "采购申请审批步骤通常包括以下环节：\n\n1. **填写采购申请单**：填写详细的采购信息，如采购物品、数量、用途、预算", "correct": false}
+{"query": "今天工作有点忙呀", "expected": "chitchat", "pred": "工作忙", "raw": "工作忙", "correct": false}
+{"query": "北京部门和成都部门在加班流程上有什么不同（补充场景34）", "expected": "comparative", "pred": "加班流程不同", "raw": "加班流程不同", "correct": false}
+{"query": "公司对发票有哪些禁止性规定（补充场景29）", "expected": "policy", "pred": "禁止性规定", "raw": "禁止性规定", "correct": false}
+{"query": "公司关于数据权限的管理办法在哪里？", "expected": "policy", "pred": "数据权限", "raw": "数据权限", "correct": false}
+{"query": "将申请指南整理成一份便于员工阅读的简明说明（补充场景16）", "expected": "summary", "pred": "补充场景16", "raw": "补充场景16", "correct": false}
+{"query": "提炼报销标准中关于合同审批的核心要求（补充场景2）", "expected": "summary", "pred": "报销标准中关于合同审批的核心要求包括：合同需经过审批流程，确保合同条款合法合规，合同金额与实际支出相符，合同履行情况", "raw": "报销标准中关于合同审批的核心要求包括：合同需经过审批流程，确保合同条款合法合规，合同金额与实际支出相符，合同履行情况", "correct": false}
+{"query": "帮我设计一个电影的健身计划（补充场景55）", "expected": "out_of_scope", "pred": "健身计划", "raw": "健身计划", "correct": false}
+{"query": "病假最多可以申请几天？", "expected": "factual", "pred": "病假最多可以申请几天？", "raw": "病假最多可以申请几天？", "correct": false}
+{"query": "申请采购申请需要经过哪些审批步骤（补充场景72）", "expected": "procedural", "pred": "采购申请审批步骤通常包括以下几个阶段：\n\n1. **发起申请**：用户填写采购申请表，填写采购物品、数量、用途、预算等", "raw": "采购申请审批步骤通常包括以下几个阶段：\n\n1. **发起申请**：用户填写采购申请表，填写采购物品、数量、用途、预算等", "correct": false}
+{"query": "帮我提取管理办法里的流程、材料清单和审批要求（补充场景39）", "expected": "summary", "pred": "流程", "raw": "流程", "correct": false}
+{"query": "我想确认公司培训的制度要求，帮我查一下（补充场景16）", "expected": "policy", "pred": "确认培训制度", "raw": "确认培训制度", "correct": false}
+{"query": "南京地区员工适用的绩效考核报销政策是什么？", "expected": "policy", "pred": "绩效考核", "raw": "绩效考核", "correct": false}
+{"query": "2026年北京合同审批标准有没有调整（补充场景14）", "expected": "factual", "pred": "补充场景", "raw": "补充场景", "correct": false}
+{"query": "早上好（补充场景2）", "expected": "chitchat", "pred": "补充场景2", "raw": "补充场景2", "correct": false}
+{"query": "公司用印的标准是什么（补充场景22）", "expected": "factual", "pred": "标准用印流程通常包括以下步骤：\n\n1. **申请与审批**：申请人填写用印申请表，经部门负责人审批。\n2. **", "raw": "标准用印流程通常包括以下步骤：\n\n1. **申请与审批**：申请人填写用印申请表，经部门负责人审批。\n2. **", "correct": false}
+{"query": "总部与分公司的采购申请制度是否一致？", "expected": "comparative", "pred": "采购申请制度", "raw": "采购申请制度", "correct": false}
+{"query": "哈哈，挺有意思的", "expected": "chitchat", "pred": "无", "raw": "无", "correct": false}
+{"query": "我刚入职，想申请采购申请，需要满足什么条件、准备什么材料，审批人是谁（补充场景14）", "expected": "multi_hop", "pred": "采购申请", "raw": "采购申请", "correct": false}
+{"query": "员工办理差旅申请后发生变更，应该先撤回还是直接修改？后续审批怎么走？", "expected": "multi_hop", "pred": "撤回", "raw": "撤回", "correct": false}
+{"query": "帮我预测一下明天A股的走势（补充场景65）", "expected": "out_of_scope", "pred": "未知", "raw": "未知", "correct": false}
+{"query": "帮我查一下深圳2025年采购申请相关制度（补充场景31）", "expected": "policy", "pred": "采购申请", "raw": "采购申请", "correct": false}
+{"query": "如果请假申请被退回，应该怎么修改并重新提交（补充场景37）", "expected": "procedural", "pred": "请假申请被退回，应根据退回的具体原因进行修改后重新提交。如果场景是补充场景37（例如，因未补充必要材料导致", "raw": "请假申请被退回，应根据退回的具体原因进行修改后重新提交。如果场景是补充场景37（例如，因未补充必要材料导致", "correct": false}
+{"query": "帮我查一下上海2023年年假相关制度（补充场景1）", "expected": "policy", "pred": "年假", "raw": "年假", "correct": false}
+{"query": "有空吗？", "expected": "chitchat", "pred": "空闲", "raw": "空闲", "correct": false}
+{"query": "帮我翻译这段人工智能文本。", "expected": "out_of_scope", "pred": "翻译", "raw": "翻译", "correct": false}
+{"query": "线上申请和线下申请年假，哪种流程更简单？", "expected": "comparative", "pred": "工作流程", "raw": "工作流程", "correct": false}
+{"query": "人力资源部门的年假额度是多少（补充场景33）", "expected": "factual", "pred": "年假额度根据国家和地区的劳动法规定有所不同，通常情况下，中国员工的年假额度为：\n\n- **工作满1年但不足1", "raw": "年假额度根据国家和地区的劳动法规定有所不同，通常情况下，中国员工的年假额度为：\n\n- **工作满1年但不足1", "correct": false}
+{"query": "数据权限最多可以申请几天（补充场景16）", "expected": "factual", "pred": "数据权限最多可以申请几天（补充场景16）", "raw": "数据权限最多可以申请几天（补充场景16）", "correct": false}
+{"query": "如果费用报销被拒绝，但业务已经发生，能否申诉或补充材料？", "expected": "multi_hop", "pred": "申诉", "raw": "申诉", "correct": false}
+{"query": "帮我提取管理办法里的流程、材料清单和审批要求。", "expected": "summary", "pred": "流程、材料清单、审批要求", "raw": "流程、材料清单、审批要求", "correct": false}
+{"query": "好的，明白了！", "expected": "chitchat", "pred": "None", "raw": "None", "correct": false}
+{"query": "财务部门执行的合同审批政策是什么？", "expected": "policy", "pred": "合同审批政策", "raw": "合同审批政策", "correct": false}
+{"query": "最新的项目立项制度有没有明确适用范围？", "expected": "policy", "pred": "项目立项制度的适用范围通常由组织内部的规章制度或相关文件明确规定，具体包括但不限于以下方面：\n\n1. **项目类型**：适用于哪些", "raw": "项目立项制度的适用范围通常由组织内部的规章制度或相关文件明确规定，具体包括但不限于以下方面：\n\n1. **项目类型**：适用于哪些", "correct": false}
+{"query": "公司关于培训的管理办法在哪里（补充场景32）", "expected": "policy", "pred": "培训管理办法", "raw": "培训管理办法", "correct": false}
+{"query": "我们开始吧。", "expected": "chitchat", "pred": "开始", "raw": "开始", "correct": false}
+{"query": "成都和苏州的差旅报销标准有什么区别？", "expected": "comparative", "pred": "差旅报销标准", "raw": "差旅报销标准", "correct": false}
+{"query": "南京绩效考核有多少天？", "expected": "factual", "pred": "绩效考核天数通常根据单位的具体规定而定，一般在每月或每年的一定时间内进行。如果您是想了解某个具体单位的绩效考核", "raw": "绩效考核天数通常根据单位的具体规定而定，一般在每月或每年的一定时间内进行。如果您是想了解某个具体单位的绩效考核", "correct": false}
+{"query": "项目延期导致加班申请超出原预算，如何申请变更并完成后续审批（补充场景28）", "expected": "multi_hop", "pred": "变更", "raw": "变更", "correct": false}
+{"query": "请按章节总结管理制度，保留关键条件、时限和责任部门。", "expected": "summary", "pred": "总结管理制度", "raw": "总结管理制度", "correct": false}
+{"query": "广州办公室适用哪一版加班规定（补充场景18）", "expected": "factual", "pred": "加班规定", "raw": "加班规定", "correct": false}
+{"query": "请概括报销标准的主要内容，并列出关键注意事项。", "expected": "summary", "pred": "意图标签：报销标准与注意事项概括", "raw": "意图标签：报销标准与注意事项概括", "correct": false}
+{"query": "帮我规划一次去天气的旅游行程（补充场景21）", "expected": "out_of_scope", "pred": "travel_plan", "raw": "travel_plan", "correct": false}
+{"query": "对比不同职级员工的加班额度和限制（补充场景18）", "expected": "comparative", "pred": "加班额度和限制", "raw": "加班额度和限制", "correct": false}
+{"query": "苏州办公室适用哪一版病假规定（补充场景28）", "expected": "factual", "pred": "病假", "raw": "病假", "correct": false}
+{"query": "新旧版本的年假规定有哪些变化（补充场景33）", "expected": "comparative", "pred": "补充场景33", "raw": "补充场景33", "correct": false}
+{"query": "如果用印申请被拒绝，但业务已经发生，能否申诉或补充材料？", "expected": "multi_hop", "pred": "申诉", "raw": "申诉", "correct": false}
+{"query": "先提交请假申请再补合同是否可以？需要满足哪些例外条件（补充场景29）", "expected": "multi_hop", "pred": "请假申请补合同", "raw": "请假申请补合同", "correct": false}
+{"query": "公司对绩效考核有没有金额上限？", "expected": "factual", "pred": "绩效考核的金额上限因公司政策、行业规范以及具体考核标准而异，没有统一的金额上限。公司通常会根据自身的财务状况、", "raw": "绩效考核的金额上限因公司政策、行业规范以及具体考核标准而异，没有统一的金额上限。公司通常会根据自身的财务状况、", "correct": false}
+{"query": "广州年和上海年的用印标准对比一下（补充场景6）", "expected": "comparative", "pred": "意图标签：对比类", "raw": "意图标签：对比类", "correct": false}
+{"query": "请检索管理制度里有关离职的条款。", "expected": "policy", "pred": "离职", "raw": "离职", "correct": false}
+{"query": "帮我分析旅行的市场行情（补充场景63）", "expected": "out_of_scope", "pred": "市场行情", "raw": "市场行情", "correct": false}
+{"query": "用五条要点概括病假相关文件（补充场景40）", "expected": "summary", "pred": "病假相关文件的五条要点如下：\n\n1. **病假申请**：员工需填写病假申请表，说明病假原因、持续", "raw": "病假相关文件的五条要点如下：\n\n1. **病假申请**：员工需填写病假申请表，说明病假原因、持续", "correct": false}
+{"query": "下午好呀", "expected": "chitchat", "pred": "无", "raw": "无", "correct": false}
+{"query": "解释一下健身的历史背景（补充场景22）", "expected": "out_of_scope", "pred": "健身的历史背景（补充场景22）", "raw": "健身的历史背景（补充场景22）", "correct": false}
+{"query": "在OA系统里如何提交请假申请（补充场景53）", "expected": "procedural", "pred": "请假申请", "raw": "请假申请", "correct": false}
+{"query": "谁负责审批加班申请？审批完成后如何查询结果（补充场景58）", "expected": "procedural", "pred": "审批流程涉及多个部门，通常由人力资源部门或行政部门负责审批加班申请。审批完成后，查询结果可以通过公司内部系统或HR部门进行查询。", "raw": "审批流程涉及多个部门，通常由人力资源部门或行政部门负责审批加班申请。审批完成后，查询结果可以通过公司内部系统或HR部门进行查询。", "correct": false}
+{"query": "员工离职前还有未完成的合同审批，应该由谁接手，费用如何结算（补充场景7）", "expected": "multi_hop", "pred": "离职员工合同审批交接流程及费用结算流程。", "raw": "离职员工合同审批交接流程及费用结算流程。", "correct": false}
+{"query": "如果系统里查不到采购申请的审批记录，应该联系谁核实并补录（补充场景30）", "expected": "multi_hop", "pred": "补录", "raw": "补录", "correct": false}
+{"query": "申请费用报销需要经过哪些审批步骤？", "expected": "procedural", "pred": "费用报销", "raw": "费用报销", "correct": false}
+{"query": "用五条要点概括培训相关文件（补充场景30）", "expected": "summary", "pred": "培训相关文件的五条要点如下：\n\n1. **培训目标**：明确培训的目的和预期成果，确保培训内容与组织需求一致。", "raw": "培训相关文件的五条要点如下：\n\n1. **培训目标**：明确培训的目的和预期成果，确保培训内容与组织需求一致。  \n", "correct": false}
+{"query": "总结一下公司最新调休文件的变化点（补充场景67）", "expected": "summary", "pred": "意图标签：公司政策更新", "raw": "意图标签：公司政策更新", "correct": false}
+{"query": "如果系统里查不到采购申请的审批记录，应该联系谁核实并补录？", "expected": "multi_hop", "pred": "采购申请的审批记录未查到，应联系采购部门或审批人员核实并补录。", "raw": "采购申请的审批记录未查到，应联系采购部门或审批人员核实并补录。", "correct": false}
+{"query": "人力资源员工办理差旅申请的具体流程是什么？", "expected": "procedural", "pred": "差旅申请", "raw": "差旅申请", "correct": false}
+{"query": "帮我预测一下明天A股的走势（补充场景49）", "expected": "out_of_scope", "pred": "未知", "raw": "未知", "correct": false}
+{"query": "员工申请发票需要满足哪些基本条件？", "expected": "factual", "pred": "发票申请条件通常包括以下基本内容：\n\n1. **有合法的业务活动**：员工需有实际的业务活动或工作内容，才能申请", "raw": "发票申请条件通常包括以下基本内容：\n\n1. **有合法的业务活动**：员工需有实际的业务活动或工作内容，才能申请", "correct": false}
+{"query": "上海入职有多少天（补充场景41）", "expected": "factual", "pred": "工作日", "raw": "工作日", "correct": false}
+{"query": "正式员工与试用期员工的年假要求一样吗？", "expected": "comparative", "pred": "试用期员工的年假要求与正式员工不同，通常试用期员工的年假天数较少，具体规定因公司制度而异", "raw": "试用期员工的年假要求与正式员工不同，通常试用期员工的年假天数较少，具体规定因公司制度而异", "correct": false}
+{"query": "比较一下广州、上海两地的用印政策（补充场景22）", "expected": "comparative", "pred": "用印政策", "raw": "用印政策", "correct": false}
+{"query": "苏州年和深圳年的费用报销标准对比一下。", "expected": "comparative", "pred": "费用报销标准", "raw": "费用报销标准", "correct": false}
+{"query": "如果采购申请被拒绝，但业务已经发生，能否申诉或补充材料？", "expected": "multi_hop", "pred": "补充材料", "raw": "补充材料", "correct": false}
+{"query": "权限申请应该从哪里发起？", "expected": "procedural", "pred": "权限申请应从系统管理员或相关权限管理岗位发起。", "raw": "权限申请应从系统管理员或相关权限管理岗位发起。", "correct": false}
+{"query": "我们开始吧", "expected": "chitchat", "pred": "开始", "raw": "开始", "correct": false}
+{"query": "线上申请和线下申请发票，哪种流程更简单（补充场景37）", "expected": "comparative", "pred": "线上申请和线下申请发票，哪种流程更简单，取决于具体场景和需求。以下是两种方式的对比：\n\n1. **线上申请**：", "raw": "线上申请和线下申请发票，哪种流程更简单，取决于具体场景和需求。以下是两种方式的对比：\n\n1. **线上申请**：\n  ", "correct": false}
+{"query": "我刚入职，想申请费用报销，需要满足什么条件、准备什么材料，审批人是谁？", "expected": "multi_hop", "pred": "费用报销", "raw": "费用报销", "correct": false}
+{"query": "下午好，谢谢", "expected": "chitchat", "pred": "问候", "raw": "问候", "correct": false}
+{"query": "帮我规划一次去天气的旅游行程（补充场景5）", "expected": "out_of_scope", "pred": "意图标签：旅游行程规划", "raw": "意图标签：旅游行程规划", "correct": false}
+{"query": "推荐几只烹饪，最好下周能涨（补充场景2）", "expected": "out_of_scope", "pred": "烹饪", "raw": "烹饪", "correct": false}
+{"query": "如果系统里查不到加班申请的审批记录，应该联系谁核实并补录（补充场景20）", "expected": "multi_hop", "pred": "补录", "raw": "补录", "correct": false}
+{"query": "介绍一下英语的做法（补充场景46）", "expected": "out_of_scope", "pred": "无法提供具体信息，因为没有足够的上下文或场景描述。", "raw": "无法提供具体信息，因为没有足够的上下文或场景描述。", "correct": false}
+{"query": "比较一下苏州、深圳两地的数据权限政策（补充场景32）", "expected": "comparative", "pred": "数据权限政策比较", "raw": "数据权限政策比较", "correct": false}
+{"query": "帮我查一下深圳2025年采购申请相关制度。", "expected": "policy", "pred": "采购申请", "raw": "采购申请", "correct": false}
+{"query": "总结一下公司最新发票文件的变化点。", "expected": "summary", "pred": "总结：公司最新发票文件的变化点包括：发票开具方式调整、税率更新、发票内容增加、电子发票推广、发票存档要求加强。", "raw": "总结：公司最新发票文件的变化点包括：发票开具方式调整、税率更新、发票内容增加、电子发票推广、发票存档要求加强。", "correct": false}

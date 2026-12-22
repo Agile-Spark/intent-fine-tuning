@@ -1,0 +1,17 @@
+[project]
+name = "intent-fine-tuning"
+version = "0.1.0"
+description = "Intent classification fine-tuning with MLX-LM LoRA"
+readme = "README.md"
+authors = [
+    { name = "shunquan.wang", email = "shunqwang@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "argilla>=2.8.0",
+    "matplotlib>=3.11.2",
+    "mlx-lm>=0.32.2",
+    "pyyaml>=6.0.5",
+    "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
+]
