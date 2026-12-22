@@ -228,7 +228,3 @@
 3. 用 Argilla 审核标注（`argilla_review.py`），尤其是上表最后一行这类多意图、有歧义的问题。
 
 ---
-
-## License
-
-[MIT](LICENSE)
