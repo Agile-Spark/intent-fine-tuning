@@ -14,4 +14,5 @@ dependencies = [
     "pyyaml>=6.0.5",
     "requests>=2.34.2",
     "scikit-learn>=1.10.0",
+    "swanlab[dashboard]>=0.10.7",
 ]

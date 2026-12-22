@@ -1,4 +1,5 @@
-# 用法: uv run mlx_lm.lora --config configs/lora.yaml   (需在项目根目录执行)
+# 用法: scripts/train.sh   (等价于 mlx_lm.lora --config configs/lora.yaml，并启用 SwanLab 本地记录；需在项目根目录或任意目录执行均可)
+# 注意: 不要直接运行 mlx_lm.lora，否则 SwanLab 会要求登录
 model: "model/Qwen3-1.7B-bf16"
 train: true
 fine_tune_type: lora
@@ -26,3 +27,8 @@ lora_parameters:
   rank: 16
   scale: 20.0
   dropout: 0.05
+
+# 训练曲线记录到 SwanLab（离线看板）。请用 scripts/train.sh 启动，它会设置 SWANLAB_MODE=local，
+# 日志写入 <adapter_path>/swanlog；查看: scripts/dashboard.sh
+report_to: swanlab
+project_name: "intent-fine-tuning"

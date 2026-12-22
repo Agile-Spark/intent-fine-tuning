@@ -14,7 +14,7 @@ from sklearn.metrics import (  # noqa: E402
     precision_recall_fscore_support,
 )
 
-INVALID = "<无效输出>"
+INVALID = "<invalid>"  # 用 ASCII：matplotlib 默认字体不含中文，会导致图中乱码和 Glyph 警告
 
 
 def compute_metrics(y_true: list[str], y_pred: list[str]) -> dict:
