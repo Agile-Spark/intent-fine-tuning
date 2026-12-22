@@ -1,0 +1,161 @@
+{
+  "accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "invalid_rate": 0.0,
+  "per_class": {
+    "chitchat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "comparative": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "factual": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "multi_hop": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "out_of_scope": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "policy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "procedural": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    },
+    "summary": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 13
+    }
+  },
+  "labels": [
+    "chitchat",
+    "comparative",
+    "factual",
+    "multi_hop",
+    "out_of_scope",
+    "policy",
+    "procedural",
+    "summary"
+  ],
+  "confusion_matrix": {
+    "chitchat": {
+      "chitchat": 13,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0
+    },
+    "comparative": {
+      "chitchat": 0,
+      "comparative": 13,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0
+    },
+    "factual": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 13,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0
+    },
+    "multi_hop": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 13,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0
+    },
+    "out_of_scope": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 13,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 0
+    },
+    "policy": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 13,
+      "procedural": 0,
+      "summary": 0
+    },
+    "procedural": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 13,
+      "summary": 0
+    },
+    "summary": {
+      "chitchat": 0,
+      "comparative": 0,
+      "factual": 0,
+      "multi_hop": 0,
+      "out_of_scope": 0,
+      "policy": 0,
+      "procedural": 0,
+      "summary": 13
+    }
+  },
+  "top_confusions": [],
+  "run_id": "20261222-141742_lora_r16-600it",
+  "tag": "lora",
+  "name": "r16-600it",
+  "timestamp": "2026-12-22T14:17:42",
+  "model": "model/Qwen3-1.7B-bf16",
+  "adapter": true,
+  "n_samples": 104,
+  "avg_latency_s": 0.143,
+  "test_file": "data/processed/test.jsonl",
+  "test_sha": "0203aee6f1e1"
+}

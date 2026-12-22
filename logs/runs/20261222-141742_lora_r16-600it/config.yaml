@@ -1,0 +1,34 @@
+# 用法: scripts/train.sh   (等价于 mlx_lm.lora --config configs/lora.yaml，并启用 SwanLab 本地记录；需在项目根目录或任意目录执行均可)
+# 注意: 不要直接运行 mlx_lm.lora，否则 SwanLab 会要求登录
+model: "model/Qwen3-1.7B-bf16"
+train: true
+fine_tune_type: lora
+
+# 数据目录需包含 train.jsonl / valid.jsonl (test.jsonl 由 scripts/evaluate.py 使用)
+data: "data/processed"
+adapter_path: "adapters"
+
+seed: 42
+batch_size: 4
+# 约 2~3 个 epoch: iters ≈ 训练集条数 / batch_size * epoch 数
+iters: 600
+learning_rate: 1.0e-4
+num_layers: 16          # Qwen3-1.7B 共 28 层; -1 表示全部层
+max_seq_length: 256     # 意图分类输入很短，256 足够
+grad_checkpoint: false  # 内存不足时改为 true
+mask_prompt: true       # 只对 assistant 输出计算 loss
+
+steps_per_report: 10
+steps_per_eval: 100
+save_every: 100
+val_batches: 25
+
+lora_parameters:
+  rank: 16
+  scale: 20.0
+  dropout: 0.05
+
+# 训练曲线记录到 SwanLab（离线看板）。请用 scripts/train.sh 启动，它会设置 SWANLAB_MODE=local，
+# 日志写入 <adapter_path>/swanlog；查看: scripts/dashboard.sh
+report_to: swanlab
+project_name: "intent-fine-tuning"

@@ -1,3 +1,8 @@
 run_id,time,tag,name,model,n_test,test_sha,accuracy,macro_f1,weighted_f1,invalid_rate,avg_latency_s,iters,learning_rate,batch_size,num_layers,lora_rank,f1_chitchat,f1_comparative,f1_factual,f1_multi_hop,f1_out_of_scope,f1_policy,f1_procedural,f1_summary
 20261222-134651_base_qwen3-1.7b-bf16,2026-12-22T13:46:51,base,qwen3-1.7b-bf16,model/Qwen3-1.7B-bf16,104,0203aee6f1e1,0.0,0.0,0.0,1.0,0.197,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
 20261222-134710_base-labels_qwen3-1.7b-bf16,2026-12-22T13:47:10,base-labels,qwen3-1.7b-bf16,model/Qwen3-1.7B-bf16,104,0203aee6f1e1,0.4038,0.361,0.361,0.0,0.138,,,,,,1.0,0.6,0.3448,0.0,0.3429,0.0,0.0,0.6
+20261222-135937_base,2026-12-22T13:59:37,base,,model/Qwen3-1.7B-bf16,104,0203aee6f1e1,0.0,0.0,0.0,1.0,0.196,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20261222-140138_base_qwen3-1.7b-bf16,2026-12-22T14:01:38,base,qwen3-1.7b-bf16,model/Qwen3-1.7B-bf16,104,0203aee6f1e1,0.0,0.0,0.0,1.0,0.198,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20261222-140301_base_qwen3-1.7b-bf16,2026-12-22T14:03:01,base,qwen3-1.7b-bf16,model/Qwen3-1.7B-bf16,104,0203aee6f1e1,0.0,0.0,0.0,1.0,0.197,,,,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+20261222-140333_base-labels_qwen3-1.7b-bf16,2026-12-22T14:03:33,base-labels,qwen3-1.7b-bf16,model/Qwen3-1.7B-bf16,104,0203aee6f1e1,0.4038,0.361,0.361,0.0,0.136,,,,,,1.0,0.6,0.3448,0.0,0.3429,0.0,0.0,0.6
+20261222-141742_lora_r16-600it,2026-12-22T14:17:42,lora,r16-600it,model/Qwen3-1.7B-bf16,104,0203aee6f1e1,1.0,1.0,1.0,0.0,0.143,600,0.0001,4,16,16,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

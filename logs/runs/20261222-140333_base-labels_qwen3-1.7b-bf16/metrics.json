@@ -199,14 +199,14 @@
       "count": 1
     }
   ],
-  "run_id": "20261222-134710_base-labels_qwen3-1.7b-bf16",
+  "run_id": "20261222-140333_base-labels_qwen3-1.7b-bf16",
   "tag": "base-labels",
   "name": "qwen3-1.7b-bf16",
-  "timestamp": "2026-12-22T13:47:10",
+  "timestamp": "2026-12-22T14:03:33",
   "model": "model/Qwen3-1.7B-bf16",
   "adapter": false,
   "n_samples": 104,
-  "avg_latency_s": 0.138,
+  "avg_latency_s": 0.136,
   "test_file": "data/processed/test.jsonl",
   "test_sha": "0203aee6f1e1"
 }
