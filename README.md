@@ -4,9 +4,7 @@
 
 LoRA fine-tuning of **Qwen3-1.7B** for intent classification on Apple Silicon, built on [mlx-lm](https://github.com/ml-explore/mlx-lm): input one sentence, output exactly one intent label.
 
-[Goals & Expectations](#goals--expectations) · [Parameters](#parameters) · [Results](#results) · [Documentation](#documentation)
-
-> **Setup, step-by-step training workflow and project layout:** [docs/guide.md](docs/guide.md)
+[Goals & Expectations](#goals--expectations) · [Parameters](#parameters) · [Results](#results) · [Training Guide](docs/guide.md) · [Training Records](logs/results.csv)
 
 | Test accuracy | Macro-F1 | Gain vs. zero-shot baseline | Latency | Adapter size |
 |:---:|:---:|:---:|:---:|:---:|
@@ -176,16 +174,9 @@ The three systems compared (same test set, same decoding):
 
 **Confusion matrices** (rows = true, columns = predicted)
 
-<table>
-  <tr>
-    <th align="center">B. Base + labels</th>
-    <th align="center">C. LoRA</th>
-  </tr>
-  <tr>
-    <td><img src="logs/runs/20261222-140333_base-labels_qwen3-1.7b-bf16/confusion_matrix.png" alt="Confusion matrix of B"></td>
-    <td><img src="logs/runs/20261222-141742_lora_r16-600it/confusion_matrix.png" alt="Confusion matrix of C"></td>
-  </tr>
-</table>
+| B. Base + labels | C. LoRA |
+|:---:|:---:|
+| ![Confusion matrix of B](logs/runs/20261222-140333_base-labels_qwen3-1.7b-bf16/confusion_matrix.png) | ![Confusion matrix of C](logs/runs/20261222-141742_lora_r16-600it/confusion_matrix.png) |
 
 ### Sample-level comparison
 
@@ -237,11 +228,6 @@ Treat 100% as "learns this label scheme well", **not** as a production accuracy 
 3. Use Argilla to audit labels (`argilla_review.py`), especially ambiguous multi-intent queries like the last row of the table above.
 
 ---
-
-## Documentation
-
-- [Setup & training guide](docs/guide.md): project layout, environment, data preparation, baselines, training, evaluation, comparison, Argilla review, inference, deployment.
-- Records: [`logs/results.csv`](logs/results.csv) (one row per evaluation) and `logs/runs/<run_id>/` (metrics, confusion matrix, per-sample predictions).
 
 ## License
 

@@ -4,9 +4,7 @@
 
 基于 [mlx-lm](https://github.com/ml-explore/mlx-lm) 在 Apple Silicon 上对 **Qwen3-1.7B** 做 **LoRA** 微调，用于意图分类：输入一句话，只输出一个意图标签。
 
-[目标与期望](#目标与期望) · [参数信息](#参数信息) · [实验结果](#实验结果) · [文档](#文档)
-
-> **环境准备、分步训练流程和项目结构：** [docs/guide.zh-CN.md](docs/guide.zh-CN.md)
+[目标与期望](#目标与期望) · [参数信息](#参数信息) · [实验结果](#实验结果) · [训练指南](docs/guide.zh-CN.md) · [训练记录](logs/results.csv)
 
 | 测试集 Accuracy | Macro-F1 | 相对 zero-shot 基线提升 | 延迟 | 适配器大小 |
 |:---:|:---:|:---:|:---:|:---:|
@@ -176,30 +174,23 @@
 
 **混淆矩阵**（行 = 真实，列 = 预测）
 
-<table>
-  <tr>
-    <th align="center">B. 基座 + 标签集合</th>
-    <th align="center">C. LoRA 微调</th>
-  </tr>
-  <tr>
-    <td><img src="logs/runs/20261222-140333_base-labels_qwen3-1.7b-bf16/confusion_matrix.png" alt="B 的混淆矩阵"></td>
-    <td><img src="logs/runs/20261222-141742_lora_r16-600it/confusion_matrix.png" alt="C 的混淆矩阵"></td>
-  </tr>
-</table>
+| B. 基座 + 标签集合                                                                           | C. LoRA 微调                                                                |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| ![B 的混淆矩阵](logs/runs/20261222-140333_base-labels_qwen3-1.7b-bf16/confusion_matrix.png) | ![C 的混淆矩阵](logs/runs/20261222-141742_lora_r16-600it/confusion_matrix.png) |
 
 ### 逐条样本对比
 
 来自三次评估的 `predictions.jsonl`。
 
-| 问题（测试集） | 期望 | A. 基座（原始输出） | B. 基座 + 标签集合 | C. LoRA |
-|---|---|---|---|---|
-| 线上申请和线下申请项目立项，哪种流程更简单（补充场景27） | `comparative` | 项目立项流程的复杂程度因具体情况而异… | `out_of_scope` | **`comparative`** |
-| 第一次办理合同审批，能按步骤说明一下吗（补充场景59） | `procedural` | 合同审批 | `comparative` | **`procedural`** |
-| 最新的发票制度有没有明确适用范围？ | `policy` | 发票制度的适用范围通常由国家税务总局… | `out_of_scope` | **`policy`** |
-| 提炼管理制度中关于培训的核心要求。 | `summary` | 培训 | `factual` | **`summary`** |
-| 病假最多可以申请几天？ | `factual` | 病假最多可以申请几天？ | `out_of_scope` | **`factual`** |
-| 员工办理差旅申请后发生变更，应该先撤回还是直接修改？后续审批怎么走？ | `multi_hop` | 撤回 | `out_of_scope` | **`multi_hop`** |
-| 解释一下健身的历史背景（补充场景22） | `out_of_scope` | 健身的历史背景（补充场景22） | `summary` | **`out_of_scope`** |
+| 问题（测试集）                            | 期望             | A. 基座（原始输出）         | B. 基座 + 标签集合   | C. LoRA            |
+| ---------------------------------- | -------------- | ------------------- | -------------- | ------------------ |
+| 线上申请和线下申请项目立项，哪种流程更简单（补充场景27）      | `comparative`  | 项目立项流程的复杂程度因具体情况而异… | `out_of_scope` | **`comparative`**  |
+| 第一次办理合同审批，能按步骤说明一下吗（补充场景59）        | `procedural`   | 合同审批                | `comparative`  | **`procedural`**   |
+| 最新的发票制度有没有明确适用范围？                  | `policy`       | 发票制度的适用范围通常由国家税务总局… | `out_of_scope` | **`policy`**       |
+| 提炼管理制度中关于培训的核心要求。                  | `summary`      | 培训                  | `factual`      | **`summary`**      |
+| 病假最多可以申请几天？                        | `factual`      | 病假最多可以申请几天？         | `out_of_scope` | **`factual`**      |
+| 员工办理差旅申请后发生变更，应该先撤回还是直接修改？后续审批怎么走？ | `multi_hop`    | 撤回                  | `out_of_scope` | **`multi_hop`**    |
+| 解释一下健身的历史背景（补充场景22）                | `out_of_scope` | 健身的历史背景（补充场景22）     | `summary`      | **`out_of_scope`** |
 
 ### 新问题推理
 
@@ -237,11 +228,6 @@
 3. 用 Argilla 审核标注（`argilla_review.py`），尤其是上表最后一行这类多意图、有歧义的问题。
 
 ---
-
-## 文档
-
-- [环境与训练指南](docs/guide.zh-CN.md)：项目结构、环境、数据准备、基线、训练、评估、对比、Argilla 复核、推理、部署。
-- 记录：[`logs/results.csv`](logs/results.csv)（每次评估一行）和 `logs/runs/<run_id>/`（指标、混淆矩阵、逐条预测）。
 
 ## License
 
