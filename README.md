@@ -226,5 +226,3 @@ Treat 100% as "learns this label scheme well", **not** as a production accuracy 
 1. Build a held-out set of **real, human-written queries** (not from the same templates) and evaluate on it with `evaluate.py --test-file ...`.
 2. De-duplicate near-duplicates across splits in `prepare_data.py`.
 3. Use Argilla to audit labels (`argilla_review.py`), especially ambiguous multi-intent queries like the last row of the table above.
-
----
